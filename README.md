@@ -1,0 +1,1 @@
+# socks5-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 socks5.py\n```\n
